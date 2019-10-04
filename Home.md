@@ -1,0 +1,3 @@
+Welcome to the gt6-new-workspace wiki!
+
+Feel free to add pages for documentation, tutorials, etc...
